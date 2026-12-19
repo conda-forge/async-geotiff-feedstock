@@ -1,5 +1,5 @@
 context:
-  version: "0.5.1"
+  version: "0.6.0"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/async-geotiff/async_geotiff-${{ version }}.tar.gz
-  sha256: 673e7694a6d8a39a863215e9b1b1761b2b54e2555217c65f53d0042e8eda3e30
+  sha256: 9bd94465ac5ced247526f4371db6a67562d800edf8fd2296aedb8ed0acd3decc
 
 build:
   noarch: python
